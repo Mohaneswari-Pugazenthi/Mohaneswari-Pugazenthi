@@ -30,72 +30,96 @@ Most of my recent work has involved Python, AI-powered applications, APIs, retri
 
 ---
 
+
 ## `02` / SELECTED PROJECTS
 
-<table>
+<table width="100%">
 <tr>
 <td width="50%" valign="top">
 
-### NOVAMART AI
+<h3>01 · NOVAMART AI</h3>
 
-**RAG-based Customer Support System**
+**RAG-Based Customer Support System**
 
-A full-stack application that uses uploaded documents as a knowledge source to generate relevant customer support responses with citations.
+A full-stack support application that retrieves relevant information from uploaded documents and generates grounded answers with citations.
 
-**Built with**
+**KEY FEATURES**
+- Document ingestion and processing
+- Semantic search using embeddings
+- Context-based AI responses
+- Authentication and role-based access
 
-`Python` `FastAPI` `React` `Gemini API` `ChromaDB` `MongoDB`
+**TECH STACK**
 
-[View repository](https://github.com/Mohaneswari-Pugazenthi/Customer_Support_Chatbot)
+`Python` `FastAPI` `React` `Gemini` `ChromaDB` `MongoDB`
+
+<a href="https://github.com/Mohaneswari-Pugazenthi/Customer_Support_Chatbot">↗ VIEW PROJECT</a>
 
 </td>
 <td width="50%" valign="top">
 
-### TENIX
+<h3>02 · TENIX</h3>
 
 **2D Floor Plan to 3D Walkthrough**
 
-A team project exploring how floor plan images can be processed into structured layouts and 3D geometry for walkthrough and training applications.
+A team project that explores converting floor plan images into structured layouts and 3D geometry for walkthrough and training applications.
 
-**Built with**
+**KEY FEATURES**
+- Floor plan image processing
+- Wall, room and door detection
+- Structured layout generation
+- 3D model export
+
+**TECH STACK**
 
 `Python` `OpenCV` `OBJ` `JavaScript`
 
-[View repository](https://github.com/Mohaneswari-Pugazenthi/AI-3D_walkthrough_generator)
+<a href="https://github.com/Mohaneswari-Pugazenthi/AI-3D_walkthrough_generator">↗ VIEW PROJECT</a>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### KARUVI AI
+<h3>03 · KARUVI AI</h3>
 
-**Voice and Vision Bookkeeping Prototype**
+**Voice & Vision Bookkeeping Prototype**
 
-An experimental project exploring voice input, OCR and multilingual workflows for bookkeeping.
+An experimental multilingual bookkeeping assistant exploring voice input and document/image-based data extraction.
 
-**Built with**
+**KEY FEATURES**
+- Speech-to-text processing
+- OCR-based text extraction
+- Tamil and English workflows
+- Local AI model experimentation
+
+**TECH STACK**
 
 `Python` `Qwen` `Faster-Whisper` `EasyOCR`
 
-[View repository](https://github.com/Mohaneswari-Pugazenthi/Karuvi-AI-Prototype)
+<a href="https://github.com/Mohaneswari-Pugazenthi/Karuvi-AI-Prototype">↗ VIEW PROJECT</a>
 
 </td>
 <td width="50%" valign="top">
 
-### MORE IN PROGRESS
+<h3>04 · EXPERIMENTS</h3>
 
-I also experiment with AI automation, application development and new tools.
+**Other Development Work**
 
-I use personal projects to explore ideas, test approaches and improve my engineering skills.
+Small experiments and ongoing explorations in AI engineering and application development.
 
-[Explore all repositories](https://github.com/Mohaneswari-Pugazenthi?tab=repositories)
+Currently exploring:
+- Agentic AI workflows
+- LLM application development
+- AI-powered automation
+- Backend development
+
+<a href="https://github.com/Mohaneswari-Pugazenthi?tab=repositories">↗ ALL REPOSITORIES</a>
 
 </td>
 </tr>
 </table>
 
----
 
 ## `03` / TECHNOLOGY
 
