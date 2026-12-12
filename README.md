@@ -157,11 +157,16 @@ More projects and experiments will be showcased here as they mature.
 
 ## 🤝 Let's Connect
 
-<div align="center">
+\<div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mohaneswari-Pugazenthi)
+\<a href="[https://www.linkedin.com/in/mohaneswari-pugazenthi-9bb6b0342/](https://www.linkedin.com/in/mohaneswari-pugazenthi-9bb6b0342/)">   \<img src="[https://img.shields.io/badge/LinkedIn-Connect_with_me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect_with_me-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/> \</a> \<a href="mailto\:monesh2586\@gmail.com">   \<img src="[https://img.shields.io/badge/Gmail-Contact_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-Contact_me-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/> \</a> \<a href="[https://github.com/Mohaneswari-Pugazenthi](https://github.com/Mohaneswari-Pugazenthi)">   \<img src="[https://img.shields.io/badge/GitHub-Follow_me-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow_me-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/> \</a>
 
-**Thanks for visiting my profile!**
+**Open to connecting with developers, AI enthusiasts and collaborators!**
+
+*Let's learn, build and innovate together.*
+
+\</div>
+
 
 ⭐ If you find my projects interesting, feel free to explore and connect.
 
